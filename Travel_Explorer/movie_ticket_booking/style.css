@@ -1,0 +1,485 @@
+ 
+/* ==============================
+   GENERAL STYLING
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #111111;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* ==============================
+   NAVBAR
+================================ */
+
+.navbar {
+    background-color: #181818;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: #ff3d3d !important;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.navbar .nav-link {
+    color: #ffffff !important;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: #ff3d3d !important;
+}
+
+/* ==============================
+   HERO SECTION
+================================ */
+
+.hero {
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.75),
+        rgba(0, 0, 0, 0.85)
+    ),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba")
+    center/cover no-repeat;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #ff3d3d;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #dddddd;
+}
+
+/* ==============================
+   SECTION HEADINGS
+================================ */
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+
+.section-title span {
+    color: #ff3d3d;
+}
+
+/* ==============================
+   MOVIE CARDS
+================================ */
+
+.movie-section {
+    padding: 60px 0;
+}
+
+.movie-card {
+    background-color: #1e1e1e;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s ease;
+    height: 100%;
+}
+
+.movie-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(255, 61, 61, 0.25);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.movie-card .card-body {
+    padding: 20px;
+}
+
+.movie-card .card-title {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.movie-card .card-text {
+    color: #bbbbbb;
+    font-size: 14px;
+}
+
+.movie-card .btn {
+    background-color: #ff3d3d;
+    color: #ffffff;
+    border: none;
+    padding: 9px 20px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.movie-card .btn:hover {
+    background-color: #d92525;
+}
+
+/* ==============================
+   BOOKING SECTION
+================================ */
+
+.booking-section {
+    background-color: #181818;
+    padding: 60px 0;
+}
+
+.booking-box {
+    background-color: #222222;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.form-label {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.form-control,
+.form-select {
+    background-color: #333333;
+    color: #ffffff;
+    border: 1px solid #555555;
+    padding: 12px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #333333;
+    color: #ffffff;
+    border-color: #ff3d3d;
+    box-shadow: 0 0 5px rgba(255, 61, 61, 0.4);
+}
+
+.form-control::placeholder {
+    color: #aaaaaa;
+}
+
+.form-select option {
+    background-color: #222222;
+    color: #ffffff;
+}
+
+/* ==============================
+   SHOW TIMINGS
+================================ */
+
+.showtime-btn {
+    background-color: #333333;
+    color: #ffffff;
+    border: 1px solid #555555;
+    padding: 10px 18px;
+    margin: 5px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.showtime-btn:hover,
+.showtime-btn.active {
+    background-color: #ff3d3d;
+    color: #ffffff;
+    border-color: #ff3d3d;
+}
+
+/* ==============================
+   SEAT SELECTION
+================================ */
+
+.screen {
+    width: 80%;
+    margin: 30px auto;
+    padding: 10px;
+    background-color: #ffffff;
+    color: #111111;
+    text-align: center;
+    border-radius: 50% 50% 5px 5px;
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.3);
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.seat-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.seat-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.row-label {
+    width: 20px;
+    color: #bbbbbb;
+    font-weight: bold;
+}
+
+.seat {
+    width: 35px;
+    height: 35px;
+    border-radius: 8px 8px 4px 4px;
+    background-color: #444444;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.seat:hover:not(.occupied) {
+    transform: scale(1.15);
+    background-color: #ff7777;
+}
+
+.seat.selected {
+    background-color: #28a745;
+}
+
+.seat.occupied {
+    background-color: #777777;
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+/* ==============================
+   SEAT LEGEND
+================================ */
+
+.seat-legend {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #dddddd;
+    font-size: 14px;
+}
+
+.legend-seat {
+    width: 18px;
+    height: 18px;
+    display: inline-block;
+    border-radius: 4px;
+}
+
+.legend-seat.available {
+    background-color: #444444;
+}
+
+.legend-seat.selected {
+    background-color: #28a745;
+}
+
+.legend-seat.occupied {
+    background-color: #777777;
+}
+
+/* ==============================
+   BOOKING SUMMARY
+================================ */
+
+.booking-summary {
+    background-color: #292929;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+.booking-summary h4 {
+    color: #ff3d3d;
+    margin-bottom: 15px;
+}
+
+.booking-summary p {
+    color: #dddddd;
+    margin-bottom: 8px;
+}
+
+.total-price {
+    color: #28a745;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* ==============================
+   BUTTONS
+================================ */
+
+.btn-book {
+    background-color: #ff3d3d;
+    color: #ffffff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-book:hover {
+    background-color: #d92525;
+    color: #ffffff;
+}
+
+/* ==============================
+   BOOKING MODAL
+================================ */
+
+.modal-content {
+    background-color: #222222;
+    color: #ffffff;
+    border: 1px solid #444444;
+    border-radius: 12px;
+}
+
+.modal-header {
+    border-bottom: 1px solid #444444;
+}
+
+.modal-header .modal-title {
+    color: #ff3d3d;
+    font-weight: bold;
+}
+
+.modal-footer {
+    border-top: 1px solid #444444;
+}
+
+.btn-close {
+    filter: invert(1);
+}
+
+/* ==============================
+   ALERT
+================================ */
+
+.alert {
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* ==============================
+   FOOTER
+================================ */
+
+footer {
+    background-color: #080808;
+    color: #aaaaaa;
+    text-align: center;
+    padding: 25px 10px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 0;
+}
+
+footer span {
+    color: #ff3d3d;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 300px;
+        padding: 50px 15px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .section-title {
+        font-size: 26px;
+    }
+
+    .movie-card img {
+        height: 280px;
+    }
+
+    .booking-box {
+        padding: 18px;
+    }
+
+    .seat {
+        width: 28px;
+        height: 28px;
+    }
+
+    .seat-row {
+        gap: 7px;
+    }
+
+    .screen {
+        width: 95%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .seat {
+        width: 24px;
+        height: 24px;
+    }
+
+    .seat-row {
+        gap: 5px;
+    }
+
+    .seat-legend {
+        gap: 12px;
+    }
+}

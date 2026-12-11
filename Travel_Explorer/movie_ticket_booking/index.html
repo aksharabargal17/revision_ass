@@ -1,0 +1,886 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MovieHub - Movie Ticket Booking</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#home">
+                <span class="brand-icon">🎬</span> MovieHub
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#movies">Movies</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#booking">Book Tickets</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+
+        <div class="container">
+
+            <div class="hero-content">
+
+                <span class="badge bg-danger mb-3">
+                    WELCOME TO MOVIEHUB
+                </span>
+
+                <h1>
+                    Experience Movies
+                    <br>
+                    Like Never Before!
+                </h1>
+
+                <p>
+                    Book your favourite movie tickets online.
+                    Choose your seats and enjoy the show!
+                </p>
+
+                <a href="#movies" class="btn btn-danger btn-lg">
+                    Explore Movies
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Movies Section -->
+    <section class="movies-section py-5" id="movies">
+
+        <div class="container">
+
+            <div class="section-heading text-center mb-5">
+
+                <h2>Now Showing</h2>
+
+                <p>
+                    Choose your favourite movie and book your tickets.
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Movie 1 -->
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="card movie-card">
+
+                        <img
+                            src="https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg"
+                            class="card-img-top"
+                            alt="Oppenheimer movie poster">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">Oppenheimer</h5>
+
+                            <p class="movie-info">
+                                Drama | History | 3h 0m
+                            </p>
+
+                            <p class="rating">⭐ 8.3/10</p>
+
+                            <button type="button"
+                                class="btn btn-danger w-100"
+                                onclick="selectMovie('Oppenheimer', 250)">
+
+                                Book Tickets
+
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Movie 2 -->
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="card movie-card">
+
+                        <img
+                            src="https://image.tmdb.org/t/p/w500/8b8R8l88Qje9dn9OE8PY05Nxl1X.jpg"
+                            class="card-img-top"
+                            alt="Interstellar movie poster">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">Interstellar</h5>
+
+                            <p class="movie-info">
+                                Sci-Fi | Adventure | 2h 49m
+                            </p>
+
+                            <p class="rating">⭐ 8.7/10</p>
+
+                            <button type="button"
+                                class="btn btn-danger w-100"
+                                onclick="selectMovie('Interstellar', 220)">
+
+                                Book Tickets
+
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Movie 3 -->
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="card movie-card">
+
+                        <img
+                            src="https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg"
+                            class="card-img-top"
+                            alt="The Shawshank Redemption poster">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                The Shawshank Redemption
+                            </h5>
+
+                            <p class="movie-info">
+                                Drama | Thriller | 2h 22m
+                            </p>
+
+                            <p class="rating">⭐ 9.3/10</p>
+
+                            <button type="button"
+                                class="btn btn-danger w-100"
+                                onclick="selectMovie('The Shawshank Redemption', 200)">
+
+                                Book Tickets
+
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Movie 4 -->
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="card movie-card">
+
+                        <img
+                            src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg"
+                            class="card-img-top"
+                            alt="Spider-Man No Way Home poster">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Spider-Man: No Way Home
+                            </h5>
+
+                            <p class="movie-info">
+                                Action | Adventure | 2h 28m
+                            </p>
+
+                            <p class="rating">⭐ 8.2/10</p>
+
+                            <button type="button"
+                                class="btn btn-danger w-100"
+                                onclick="selectMovie('Spider-Man: No Way Home', 280)">
+
+                                Book Tickets
+
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Booking Section -->
+    <section class="booking-section py-5" id="booking">
+
+        <div class="container">
+
+            <div class="section-heading text-center mb-4">
+
+                <h2>Book Your Tickets</h2>
+
+                <p>
+                    Select a movie, showtime and your favourite seats.
+                </p>
+
+            </div>
+
+            <div class="booking-box mx-auto">
+
+                <!-- Selected Movie -->
+                <div class="mb-4">
+
+                    <label for="selectedMovie" class="form-label">
+                        Selected Movie
+                    </label>
+
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="selectedMovie"
+                        value="Select a movie from above"
+                        readonly>
+
+                </div>
+
+
+                <!-- Showtime -->
+                <div class="mb-4">
+
+                    <label class="form-label">
+                        Select Show Timing
+                    </label>
+
+                    <div class="show-timings">
+
+                        <button type="button" class="time-btn"
+                            onclick="selectTime(this, '10:00 AM')">
+                            10:00 AM
+                        </button>
+
+                        <button type="button" class="time-btn"
+                            onclick="selectTime(this, '1:30 PM')">
+                            1:30 PM
+                        </button>
+
+                        <button type="button" class="time-btn"
+                            onclick="selectTime(this, '4:30 PM')">
+                            4:30 PM
+                        </button>
+
+                        <button type="button" class="time-btn"
+                            onclick="selectTime(this, '7:30 PM')">
+                            7:30 PM
+                        </button>
+
+                    </div>
+                </div>
+
+
+                <!-- Seat Selection -->
+                <div class="seat-container">
+
+                    <h5 class="text-center mb-3">
+                        Select Your Seats
+                    </h5>
+
+                    <div class="screen">
+                        SCREEN THIS WAY
+                    </div>
+
+                    <div class="seat-grid" id="seatGrid">
+                        <!-- Seats will be generated using JavaScript -->
+                    </div>
+
+
+                    <!-- Seat Legend -->
+                    <div class="seat-legend">
+
+                        <span>
+                            <i class="seat-box available"></i>
+                            Available
+                        </span>
+
+                        <span>
+                            <i class="seat-box selected"></i>
+                            Selected
+                        </span>
+
+                        <span>
+                            <i class="seat-box occupied"></i>
+                            Booked
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Booking Summary -->
+                <div class="booking-summary mt-4">
+
+                    <div>
+                        <p>Selected Seats:</p>
+                        <h6 id="selectedSeats">None</h6>
+                    </div>
+
+                    <div>
+                        <p>Total Amount:</p>
+                        <h5 id="totalAmount">₹0</h5>
+                    </div>
+
+                </div>
+
+
+                <button type="button"
+                    class="btn btn-danger btn-lg w-100 mt-4"
+                    onclick="openBookingModal()">
+
+                    Proceed to Booking
+
+                </button>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Booking Modal -->
+    <div class="modal fade"
+        id="bookingModal"
+        tabindex="-1"
+        aria-labelledby="bookingModalLabel"
+        aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content booking-modal">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title" id="bookingModalLabel">
+                        Confirm Your Booking
+                    </h5>
+
+                    <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                    </button>
+
+                </div>
+
+
+                <div class="modal-body">
+
+                    <h6>
+                        Movie:
+                        <span id="modalMovie"></span>
+                    </h6>
+
+                    <h6>
+                        Show Time:
+                        <span id="modalTime"></span>
+                    </h6>
+
+                    <h6>
+                        Seats:
+                        <span id="modalSeats"></span>
+                    </h6>
+
+                    <hr>
+
+                    <h5>
+                        Total Amount:
+                        <span id="modalAmount"></span>
+                    </h5>
+
+
+                    <div class="mb-3 mt-4">
+
+                        <label for="customerName" class="form-label">
+                            Your Name
+                        </label>
+
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="customerName"
+                            placeholder="Enter your name">
+
+                    </div>
+
+
+                    <div class="mb-3">
+
+                        <label for="customerEmail" class="form-label">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            class="form-control"
+                            id="customerEmail"
+                            placeholder="Enter your email">
+
+                    </div>
+
+                </div>
+
+
+                <div class="modal-footer">
+
+                    <button type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+
+                        Cancel
+
+                    </button>
+
+                    <button type="button"
+                        class="btn btn-danger"
+                        onclick="confirmBooking()">
+
+                        Confirm Booking
+
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Confirmation Alert -->
+    <div class="container mt-4">
+
+        <div class="alert alert-success alert-dismissible fade show d-none"
+            id="confirmationAlert"
+            role="alert">
+
+            <h5>🎉 Booking Confirmed!</h5>
+
+            <p id="confirmationMessage" class="mb-0"></p>
+
+            <button type="button"
+                class="btn-close"
+                onclick="closeAlert()"
+                aria-label="Close">
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+    <footer class="footer py-4" id="contact">
+
+        <div class="container text-center">
+
+            <h4>🎬 MovieHub</h4>
+
+            <p>Book your tickets. Enjoy your movie.</p>
+
+            <p class="mb-0">
+                © 2026 MovieHub. All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <!-- Custom JavaScript -->
+    <script>
+
+        // Global Variables
+
+        let currentMovie = "";
+        let ticketPrice = 0;
+        let selectedTime = "";
+        let selectedSeats = [];
+
+        const bookedSeats = ["A3", "B4", "C2", "D5"];
+
+
+        // Generate Seats
+
+        function generateSeats() {
+
+            const seatGrid = document.getElementById("seatGrid");
+
+            const rows = ["A", "B", "C", "D", "E"];
+
+            const seatsPerRow = 8;
+
+            for (let i = 0; i < rows.length; i++) {
+
+                const row = document.createElement("div");
+
+                row.className = "seat-row";
+
+                const rowLabel = document.createElement("span");
+
+                rowLabel.className = "row-label";
+
+                rowLabel.innerText = rows[i];
+
+                row.appendChild(rowLabel);
+
+
+                for (let j = 1; j <= seatsPerRow; j++) {
+
+                    const seatName = rows[i] + j;
+
+                    const seat = document.createElement("button");
+
+                    seat.type = "button";
+
+                    seat.innerText = j;
+
+                    seat.className = "seat";
+
+
+                    if (bookedSeats.includes(seatName)) {
+
+                        seat.classList.add("occupied");
+
+                        seat.disabled = true;
+
+                    } else {
+
+                        seat.classList.add("available");
+
+                        seat.addEventListener("click", function () {
+
+                            toggleSeat(seat, seatName);
+
+                        });
+
+                    }
+
+                    row.appendChild(seat);
+
+                }
+
+                seatGrid.appendChild(row);
+
+            }
+
+        }
+
+
+        // Select Movie
+
+        function selectMovie(movie, price) {
+
+            currentMovie = movie;
+
+            ticketPrice = price;
+
+            selectedSeats = [];
+
+            updateBookingSummary();
+
+            document.getElementById("selectedMovie").value = movie;
+
+            document.getElementById("booking").scrollIntoView({
+                behavior: "smooth"
+            });
+
+        }
+
+
+        // Select Showtime
+
+        function selectTime(button, time) {
+
+            selectedTime = time;
+
+            const buttons = document.querySelectorAll(".time-btn");
+
+            buttons.forEach(function (btn) {
+
+                btn.classList.remove("active");
+
+            });
+
+            button.classList.add("active");
+
+        }
+
+
+        // Select or Deselect Seats
+
+        function toggleSeat(seat, seatName) {
+
+            if (selectedSeats.includes(seatName)) {
+
+                selectedSeats = selectedSeats.filter(function (item) {
+
+                    return item !== seatName;
+
+                });
+
+                seat.classList.remove("selected");
+
+                seat.classList.add("available");
+
+            } else {
+
+                selectedSeats.push(seatName);
+
+                seat.classList.remove("available");
+
+                seat.classList.add("selected");
+
+            }
+
+            updateBookingSummary();
+
+        }
+
+
+        // Update Booking Summary
+
+        function updateBookingSummary() {
+
+            const seatText = selectedSeats.length > 0
+                ? selectedSeats.join(", ")
+                : "None";
+
+            document.getElementById("selectedSeats").innerText = seatText;
+
+            const total = selectedSeats.length * ticketPrice;
+
+            document.getElementById("totalAmount").innerText = "₹" + total;
+
+        }
+
+
+        // Open Booking Modal
+
+        function openBookingModal() {
+
+            if (currentMovie === "") {
+
+                alert("Please select a movie first!");
+
+                return;
+
+            }
+
+            if (selectedTime === "") {
+
+                alert("Please select a show timing!");
+
+                return;
+
+            }
+
+            if (selectedSeats.length === 0) {
+
+                alert("Please select at least one seat!");
+
+                return;
+
+            }
+
+
+            document.getElementById("modalMovie").innerText = currentMovie;
+
+            document.getElementById("modalTime").innerText = selectedTime;
+
+            document.getElementById("modalSeats").innerText =
+                selectedSeats.join(", ");
+
+            document.getElementById("modalAmount").innerText =
+                "₹" + (selectedSeats.length * ticketPrice);
+
+
+            const modalElement = document.getElementById("bookingModal");
+
+            const modal = bootstrap.Modal.getOrCreateInstance(modalElement);
+
+            modal.show();
+
+        }
+
+
+        // Confirm Booking
+
+        function confirmBooking() {
+
+            const name = document.getElementById("customerName").value.trim();
+
+            const email = document.getElementById("customerEmail").value.trim();
+
+
+            if (name === "" || email === "") {
+
+                alert("Please enter your name and email!");
+
+                return;
+
+            }
+
+
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (!emailPattern.test(email)) {
+
+                alert("Please enter a valid email address!");
+
+                return;
+
+            }
+
+
+            const total = selectedSeats.length * ticketPrice;
+
+            const message =
+                "Thank you, " + name +
+                "! Your tickets for " + currentMovie +
+                " at " + selectedTime +
+                " are confirmed. Seats: " +
+                selectedSeats.join(", ") +
+                ". Total: ₹" + total + ".";
+
+
+            document.getElementById("confirmationMessage").innerText = message;
+
+            document.getElementById("confirmationAlert").classList.remove("d-none");
+
+
+            // Mark selected seats as booked
+
+            selectedSeats.forEach(function (seatName) {
+
+                bookedSeats.push(seatName);
+
+            });
+
+
+            // Close Modal
+
+            const modalElement = document.getElementById("bookingModal");
+
+            const modal = bootstrap.Modal.getOrCreateInstance(modalElement);
+
+            modal.hide();
+
+
+            // Update selected seats in UI
+
+            document.querySelectorAll(".seat.selected").forEach(function (seat) {
+
+                seat.classList.remove("selected");
+
+                seat.classList.add("occupied");
+
+                seat.disabled = true;
+
+            });
+
+
+            // Reset Booking Details
+
+            selectedSeats = [];
+
+            selectedTime = "";
+
+            currentMovie = "";
+
+            ticketPrice = 0;
+
+
+            document.getElementById("selectedMovie").value =
+                "Select a movie from above";
+
+            document.getElementById("selectedSeats").innerText = "None";
+
+            document.getElementById("totalAmount").innerText = "₹0";
+
+            document.getElementById("customerName").value = "";
+
+            document.getElementById("customerEmail").value = "";
+
+
+            document.querySelectorAll(".time-btn").forEach(function (btn) {
+
+                btn.classList.remove("active");
+
+            });
+
+
+            // Scroll to Confirmation
+
+            document.getElementById("confirmationAlert").scrollIntoView({
+                behavior: "smooth"
+            });
+
+        }
+
+
+        // Close Confirmation Alert
+
+        function closeAlert() {
+
+            document.getElementById("confirmationAlert").classList.add("d-none");
+
+        }
+
+
+        // Initialize Seats
+
+        generateSeats();
+
+    </script>
+
+</body>
+</html>
